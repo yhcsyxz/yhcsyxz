@@ -13,7 +13,7 @@
 - 工程 / 医疗标书编制
 
 ### 资料目录
-- [可行性研究报告框架](./cniplan-consulting-templates/feasibility-study-report)
-- [社会稳定风险评估框架](./cniplan-consulting-templates/stability-risk-assessment)
-- [商业计划书 BP 框架](./cniplan-consulting-templates/business-plan)
-- [标书模板要点](./cniplan-consulting-templates/tender-bid)
+- [可行性研究报告框架](https://github.com/yhcsyxz/cniplan-consulting-templates/tree/main/feasibility-study-report)
+- [社会稳定风险评估框架](https://github.com/yhcsyxz/cniplan-consulting-templates/tree/main/stability-risk-assessment)
+- [商业计划书 BP 框架](https://github.com/yhcsyxz/cniplan-consulting-templates/tree/main/business-plan)
+- [标书模板要点](https://github.com/yhcsyxz/cniplan-consulting-templates/tree/main/tender-bid)
